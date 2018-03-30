@@ -1,7 +1,7 @@
 save object :
-CacheManager.getInstance(applicationContext).getDiskCache("dir").putObject(TAG + FACEBOOK_DATA_KEY + uidStr, mFacebookData);
+CacheManager.getInstance(applicationContext).getDiskCache("dir").putObject("KEY", mFacebookData);
 get object:
-CacheManager.getInstance(applicationContext).getDiskCache("dir").getObject(key, new AsyncCallback<List<Bean>>(){
+CacheManager.getInstance(applicationContext).getDiskCache("dir").getObject("KEY", new AsyncCallback<List<Bean>>(){
             @Override
             public void onResult(List<Bean> object) {
 
